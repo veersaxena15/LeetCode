@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/veersaxena15/LeetCode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/veersaxena15/LeetCode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/veersaxena15/LeetCode/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/veersaxena15/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/veersaxena15/LeetCode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/veersaxena15/LeetCode/tree/master/0326-power-of-three) |
 | [0504-base-7](https://github.com/veersaxena15/LeetCode/tree/master/0504-base-7) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/veersaxena15/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/veersaxena15/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/veersaxena15/LeetCode/tree/master/0198-house-robber) |
+| [0264-ugly-number-ii](https://github.com/veersaxena15/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0338-counting-bits](https://github.com/veersaxena15/LeetCode/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/veersaxena15/LeetCode/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/veersaxena15/LeetCode/tree/master/0647-palindromic-substrings) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/veersaxena15/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/veersaxena15/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/veersaxena15/LeetCode/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/veersaxena15/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/veersaxena15/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/veersaxena15/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/veersaxena15/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -440,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/veersaxena15/LeetCode/tree/master/0264-ugly-number-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/veersaxena15/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Game Theory
 |  |
